@@ -1,0 +1,8 @@
+{
+  "name": "Remix FacultyLoad — Teacher Workload \u0026 Credit Hour Calculator",
+  "description": "Calculate faculty credit hours and weekly theory/lab contact hours from course catalogs, Excel sheets, and teaching assignments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
